@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "949172093622",
+    "project_id": "nitag-task",
+    "storage_bucket": "nitag-task.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:949172093622:android:fc1a3ee2b2894e79d49c17",
+        "android_client_info": {
+          "package_name": "com.example.nitag_flutter_task"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDVdVPQMsE0o78HbS_VpKHoQL8JBk7Ld-8"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

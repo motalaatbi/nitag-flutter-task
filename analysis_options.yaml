@@ -1,0 +1,85 @@
+# ─────────────────────────────────────────────────────────────
+# 📊 Dart & Flutter Analyzer Configuration
+# ─────────────────────────────────────────────────────────────
+include: package:flutter_lints/flutter.yaml
+
+analyzer:
+  errors:
+    # Treat common issues as errors (strong static analysis)
+    missing_required_param: error
+    missing_return: error
+    dead_code: warning
+    unused_import: warning
+    unnecessary_null_comparison: warning
+    invalid_assignment: error
+    prefer_const_constructors: warning
+    prefer_const_literals_to_create_immutables: warning
+
+  exclude:
+    # Exclude generated & build files from analysis
+    - "**/*.g.dart"
+    - "**/*.freezed.dart"
+    - "**/generated_plugin_registrant.dart"
+    - "**/l10n/**"
+    - "**/gen/**"
+    - "build/**"
+
+# ─────────────────────────────────────────────────────────────
+# 🔍 Linter Rules
+# Customize the lint rules applied to this project.
+# ─────────────────────────────────────────────────────────────
+linter:
+  rules:
+    # --- Style & Formatting ---
+    prefer_single_quotes: true
+    always_use_package_imports: false
+    sort_pub_dependencies: true
+    directives_ordering: true
+    prefer_final_locals: true
+    prefer_final_fields: true
+    use_super_parameters: true
+    prefer_const_constructors: true
+    prefer_const_literals_to_create_immutables: true
+    avoid_unnecessary_containers: true
+
+    # --- Code Quality ---
+    avoid_print: true
+    avoid_redundant_argument_values: true
+    unnecessary_this: true
+    avoid_returning_null_for_future: true
+    unnecessary_await_in_return: true
+    prefer_expression_function_bodies: false
+    use_is_even_rather_than_modulo: true
+    unnecessary_late: true
+    prefer_interpolation_to_compose_strings: true
+    avoid_returning_null: true
+    unnecessary_null_checks: true
+
+    # --- Naming & Structure ---
+    camel_case_types: true
+    file_names: true
+    library_names: true
+    constant_identifier_names: false  # Allow UPPER_CASE constants
+    non_constant_identifier_names: false  # Allow lowerCamelCase variables
+    prefer_relative_imports: false  # Use package imports for clarity
+
+    # --- Documentation ---
+    public_member_api_docs: false
+    package_api_docs: false
+
+    # --- Flutter Specific ---
+    prefer_const_constructors_in_immutables: true
+    prefer_final_in_for_each: true
+    sized_box_for_whitespace: true
+    use_key_in_widget_constructors: true
+    sort_child_properties_last: true
+    avoid_init_to_null: true
+    avoid_setters_without_getters: true
+
+# ─────────────────────────────────────────────────────────────
+# ✅ Notes:
+# - Strong linting improves maintainability & team consistency.
+# - You can override any rule locally with:
+#   // ignore: rule_name
+#   // ignore_for_file: rule_name
+# ─────────────────────────────────────────────────────────────
